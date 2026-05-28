@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/CleanMvc.Application/CleanMvc.Application.csproj" />
+    <Project Path="src/CleanMvc.Domain/CleanMvc.Domain.csproj" />
+    <Project Path="src/CleanMvc.Infrastructure/CleanMvc.Infrastructure.csproj" />
+    <Project Path="src/CleanMvc.Web/CleanMvc.Web.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/CleanMvc.Application.Tests/CleanMvc.Application.Tests.csproj" />
+    <Project Path="tests/CleanMvc.Domain.Tests/CleanMvc.Domain.Tests.csproj" />
+  </Folder>
+</Solution>
